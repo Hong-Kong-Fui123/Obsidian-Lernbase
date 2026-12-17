@@ -89,8 +89,7 @@
               "title": "Lesezeichen"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -226,7 +225,7 @@
       "tldraw:Create new tldrawing": false
     }
   },
-  "active": "28c179177cf085bf",
+  "active": "361577b97157954c",
   "lastOpenFiles": [
     "Glossar/00_Glossar-Index.md",
     "Glossar/FaaS.md",
