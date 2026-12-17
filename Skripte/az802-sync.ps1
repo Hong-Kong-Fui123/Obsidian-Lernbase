@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   AZ-802-Lernfortschritt über GitHub zwischen Schul-PC und Home-Lab synchronisieren.
 

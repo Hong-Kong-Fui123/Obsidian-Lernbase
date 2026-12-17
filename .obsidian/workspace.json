@@ -227,6 +227,8 @@
   },
   "active": "361577b97157954c",
   "lastOpenFiles": [
+    "Skripte/00_LIESMICH AZ-802.md",
+    "Skripte/README.md",
     "Glossar/00_Glossar-Index.md",
     "Glossar/FaaS.md",
     "Glossar/SaaS.md",
@@ -251,8 +253,6 @@
     "50_Wissen/AZ-802/AZ-802 1 AD DS.md",
     "10_Themen/Windows Server.md",
     "10_Themen/SQL_Dateien_und_Logs.md",
-    "20_Labs/Windows Server/Aufgaben/Lösung_01_PKI-Grundlagen.md",
-    "30_Geräte/VM-Infrastruktur.md",
     "50_Wissen/AZ-802",
     "Glossar/00_Glossar-Index.md.bak",
     "50_Wissen/Docker",
